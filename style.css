@@ -1,0 +1,62 @@
+body{
+	
+	background: #A9B3CE;
+	color: #2F4858;
+	font-family: "Lato", sans-serif;
+	font-size: 16px;o
+}
+
+h1{
+	color: #FFB86F;
+	font-family: "Oswald", sans-serif;
+	font-size: 32px;o
+}
+h2{
+	color: #FFB86F;
+	font-family: "Oswald", sans-serif;
+	font-size: 24px;o 
+}
+a {
+	text-decoration: none;
+	color: gold;
+}
+a:hover{
+	color: #7CDEDC;
+}
+.card-brown{
+	background: #63535B;
+	padding: 30px;
+	border-radius: 4px;
+	box-shadow: 0 10px 30px rgba(0,0,0,1);
+	margin: 20px auto;
+}
+#container{
+	width: 700px;
+	margin: 40px auto;
+	text-align: center;
+}
+#photo_arrondie{
+	border-radius: 45px;
+}
+
+@media (max-width: 750px) {
+	#container {
+		width: 600px;
+	}
+}
+@media (max-width: 600px) {
+	#container {
+		width: 400px;
+	}
+}
+.list-link{
+	list-style: none;
+	padding: 0px;
+}
+.list-link li {
+	display: inline;
+	padding: 10px;
+}
+.list-link i {
+	font-size: 30px;
+}
